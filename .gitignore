@@ -1,0 +1,17 @@
+# CMake and build output
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+_deps/
+*.spv
+*.exe
+*.obj
+*.o
+*.pdb
+*.log
+.vscode/
+backup_before_*/
+latest_lab*_backup.txt
